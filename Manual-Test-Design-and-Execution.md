@@ -67,7 +67,7 @@ c) Invoices list (Step 9) – FAILED – it is empty (the order just placed is n
 [![Alt Text](https://github.com/user-attachments/assets/868ee0b0-e065-454a-b927-8d66b74e43df)](https://github.com/user-attachments/assets/868ee0b0-e065-454a-b927-8d66b74e43df)
 
 
-## TC003: Cart Page - proceed to checkout as a guest
+# TC003: Cart Page - proceed to checkout as a guest
 **Description:** This test case aims to verify if the user can complete the checkout process without signing in (as a guest).
 
 **Pre conditions:**
@@ -102,7 +102,7 @@ c) Order confirmation (Step 9)
 [![Alt Text](https://github.com/user-attachments/assets/889ae675-601e-4161-a713-c6b133a804a4)](https://github.com/user-attachments/assets/889ae675-601e-4161-a713-c6b133a804a4)
 
 
-## TC004: Update product quantity in the cart
+# TC004: Update product quantity in the cart
 **Description:** The objective of this test case is to verify that the user can update the quantity of a product in the cart.
 
 **Pre conditions:**
@@ -123,7 +123,7 @@ Step | Scenario | Expected   result
 **Evidence**
 [![Alt Text](https://github.com/user-attachments/assets/746a00d7-36a3-49b1-8742-c1f04f90fa56)](https://github.com/user-attachments/assets/746a00d7-36a3-49b1-8742-c1f04f90fa56)
 
-## TC005: Navigate back to catalog from the cart page
+# TC005: Navigate back to catalog from the cart page
 **Description:** This test case aims to verify that the user can go back to the catalog by clicking the "Continue Shopping button"
 
 **Pre conditions:**
