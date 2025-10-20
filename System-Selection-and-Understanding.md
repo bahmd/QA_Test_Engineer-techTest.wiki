@@ -1,4 +1,3 @@
-# System selection and understanding
 **Task:** Select a publicly accessible system and describe one critical functional flow (e.g., placing an order, user login, registration, checkout, etc.).
 
 **Expected Output:**<br>
@@ -6,17 +5,17 @@
 2. Identify the main test scenarios, including both positive and negative cases.
 3. Highlight any potential risks or dependencies (e.g., login required, unstable APIs, captcha validation, etc.).
 
-## Chosen system
+# Chosen system
 Toolshop Demo - https://practicesoftwaretesting.com/
 
 Git code and documentation - https://github.com/testsmith-io/practice-software-testing
 
 This is a demo e-commerce platform for tools, specially designed for QA practicing. It includes e-commerce features such as product catalog, cart, checkout, and user authentication. It also separates users into 2 tiers: regular users and administrators.
 
-## Critical functional flow chosen: Product purchase (including checkout)
+# Critical functional flow chosen: Product purchase (including checkout)
 The checkout flow (from navigating to the site, adding searching for a product, adding it to the cart, logging in and checking out) was chosen because it is one of the most critical flows in any e-commerce application. Also, because it involves multiple components and integrations, such as catalog, cart, authentication, and payment. This is ideal for testing functionality, UI, and process consistency. Besides that, it allows the evaluation of user experience, error handling, and data validation.
 
-### Flow Description
+## Flow Description
 The flow includes small variations as when the user decides to log in throughout the process. But to summarize it, the flow could be described as:
 1. Access the main website https://practicesoftwaretesting.com/
 2. From the Toolshop catalog section, select a product and open its details by clicking on its image or title
@@ -34,8 +33,8 @@ Additional steps could include:
 13. Verify the order is listed as the most recent order
 14. Check order details
 
-## Main test scenarios
-### Positive Scenarios
+# Main test scenarios
+## Positive Scenarios
 
 **ID** | **Scenario** | **Expected result**
 -- | -- | --
@@ -51,7 +50,7 @@ Additional steps could include:
 **P10** | Complete checkout as a guest with valid shipping and payment information | The order is completed successfully, and the confirmation message and order number are displayed
 **P11** | As a signed-in user, verify the Invoice details from the My Invoices page | The user can view the invoice (order details) for the order that was just placed
 
-### Negative Scenarios
+## Negative Scenarios
 
 **ID** | **Scenario** | **Expected result**
 -- | -- | --
@@ -64,7 +63,7 @@ Additional steps could include:
 **N7** | Change quantity to 0 or negative numbers | The user is not allowed to change quantity to 0 or negative numbers. The system will replace “0” and “-“ characters with 1
 **N8** | Simulate network failure | All data is preserved, and the page is refreshed correctly when the connection is restored
 
-## Risks and Dependecies
+# Risks and Dependecies
 * Login required: Some flows (checkout, order history, dashboards, categories/brands/products management, etc.) require authentication. There are 2 types of users available on the platform (regular users and administrators)
 * Network / API dependency: If the demo site and environment become unstable, automated tests may fail during a timeout. This may also lead to dynamic time for UI loading
 * Dynamic data: Products, stock, or prices may change from one run to another.
