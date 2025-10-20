@@ -1,5 +1,5 @@
 # QA Test Engineer: tech test
-This repository will be available to showcase my work as a QA Test Engineer
+This repository will be available to showcase my work as a QA Test Engineer.<br>
 The tasks are:
 
 ## 1. System selection and understanding
